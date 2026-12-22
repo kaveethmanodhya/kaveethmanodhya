@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56" role="img" aria-labelledby="title">
+<title id="title">Building modern web experiences. Designing thoughtful interfaces. Turning ideas into digital products.</title>
+<style>.phrase{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:19px;fill:#c6dcf4;opacity:0;animation:cycle 12s ease-in-out infinite}.p1{opacity:1}.p2{animation-delay:4s}.p3{animation-delay:8s}.dot{animation:pulse 2s ease-in-out infinite}@keyframes cycle{0%,2%{opacity:0;transform:translateY(4px)}5%,28%{opacity:1;transform:translateY(0)}32%,100%{opacity:0;transform:translateY(-4px)}}@keyframes pulse{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){.phrase,.dot{animation:none!important}.p1{opacity:1}.p2,.p3{opacity:0}}</style>
+<rect x="1" y="1" width="998" height="54" rx="12" fill="#0d1728" stroke="#2a405b"/>
+<circle cx="25" cy="28" r="4" fill="#67e8f9" class="dot"/><path d="M44 16V40" stroke="#354d6b"/>
+<g><text x="65" y="34" class="phrase p1">Building modern web experiences.</text><text x="65" y="34" class="phrase p2">Designing thoughtful interfaces.</text><text x="65" y="34" class="phrase p3">Turning ideas into digital products.</text></g>
+<text x="971" y="33" text-anchor="end" font-family="monospace" font-size="12" letter-spacing="1.5" fill="#809dbd">// CURRENT FOCUS</text>
+</svg>

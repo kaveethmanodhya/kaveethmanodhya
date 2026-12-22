@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="326" viewBox="0 0 1000 326" role="img" aria-labelledby="title desc">
+  <title id="title">Kaveeth Manodhya — Developer, Designer, Creator</title>
+  <desc id="desc">A midnight-blue developer interface with a moving orbital graphic, a subtle scanner and a glowing signal.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080e1b"/><stop offset="1" stop-color="#111e33"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#2563eb" stop-opacity=".32"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f8fafc"/><stop offset="1" stop-color="#a5d8ff"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#60a5fa" stop-opacity="0"/><stop offset=".5" stop-color="#60a5fa" stop-opacity=".09"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#9ec5ff" stroke-opacity=".055"/></pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="998" height="324" rx="21"/></clipPath>
+  </defs>
+  <style>
+    .orbit{transform-origin:800px 156px;animation:rotate 28s linear infinite}.orbit2{transform-origin:800px 156px;animation:rotateBack 34s linear infinite}.signal{animation:pulse 3s ease-in-out infinite}.scanner{animation:scan 8s ease-in-out infinite}.spark{animation:pulse 4s ease-in-out infinite}.s2{animation-delay:-1.5s}.s3{animation-delay:-2.6s}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.sans{font-family:Arial,Helvetica,sans-serif}
+    @keyframes rotate{to{transform:rotate(360deg)}}@keyframes rotateBack{to{transform:rotate(-360deg)}}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}@keyframes scan{0%,100%{transform:translateY(-90px);opacity:0}20%,80%{opacity:1}90%{transform:translateY(340px);opacity:0}}@media(prefers-reduced-motion:reduce){.orbit,.orbit2,.signal,.scanner,.spark{animation:none!important}.scanner{display:none}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="326" fill="url(#bg)"/><rect width="1000" height="326" fill="url(#grid)"/>
+    <ellipse cx="805" cy="157" rx="255" ry="225" fill="url(#halo)"/>
+    <rect class="scanner" x="0" y="0" width="1000" height="36" fill="url(#scan)"/>
+    <path d="M32 65V32H65 M935 32H968V65 M32 260V293H65 M935 293H968V260" stroke="#60a5fa" opacity=".65" fill="none" stroke-width="1.4"/>
+    <rect x="61" y="52" width="202" height="29" rx="14.5" fill="#13253d" stroke="#375779"/>
+    <circle cx="78" cy="66.5" r="4" fill="#67e8f9" class="signal"/><text x="92" y="71" font-size="11.5" letter-spacing="1.4" fill="#b9d9f8" class="mono">CREATIVE DEVELOPER</text>
+    <text x="61" y="146" font-size="58" font-weight="700" letter-spacing="-1.6" fill="#f8fafc" class="sans">KAVEETH</text>
+    <text x="61" y="207" font-size="58" font-weight="700" letter-spacing="-1.6" fill="url(#name)" class="sans">MANODHYA</text>
+    <text x="64" y="244" font-size="19" fill="#b4c9e1" class="sans">Developer  /  Designer  /  Creator</text>
+    <rect x="64" y="267" width="485" height="1" fill="url(#line)" opacity=".65"/>
+    <text x="64" y="287" font-size="11" letter-spacing="2.1" fill="#8ba9cc" class="mono">BUILD WITH PURPOSE. CREATE WITH CURIOSITY.</text>
+    <g fill="none" stroke="#7db7ff">
+      <circle cx="800" cy="156" r="117" opacity=".11"/><circle cx="800" cy="156" r="94" opacity=".20"/><circle cx="800" cy="156" r="70" opacity=".16"/>
+      <g class="orbit"><circle cx="800" cy="156" r="117" stroke-dasharray="92 643" stroke-width="2" stroke="#60a5fa" opacity=".86"/><circle cx="917" cy="156" r="4.5" fill="#67e8f9" stroke="none"/><circle cx="683" cy="156" r="2.5" fill="#60a5fa" stroke="none"/></g>
+      <g class="orbit2"><circle cx="800" cy="156" r="94" stroke-dasharray="12 10 2 10" opacity=".5"/><path d="M800 62 A94 94 0 0 1 894 156" stroke="#93c5fd" stroke-width="2.3" opacity=".85"/><circle cx="800" cy="62" r="3" fill="#e0f2fe" stroke="none"/></g>
+      <path d="M800 27V36 M800 276V285 M671 156H680 M920 156H929" opacity=".65"/>
+      <rect x="750" y="106" width="100" height="100" rx="22" transform="rotate(45 800 156)" fill="#102440" fill-opacity=".75" stroke="#60a5fa" stroke-opacity=".35"/>
+      <path d="M780 140l-18 16 18 16 M820 140l18 16-18 16 M808 133l-16 46" stroke="#b9e2ff" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g fill="#9bd7ff"><circle cx="656" cy="87" r="2" class="spark"/><circle cx="936" cy="218" r="2.5" class="spark s2"/><circle cx="710" cy="267" r="1.7" class="spark s3"/><circle cx="948" cy="94" r="1.7" class="spark s3"/></g>
+    <text x="800" y="298" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#809dbd" class="mono">DESIGN / CODE / CREATE</text>
+  </g>
+  <rect x="1" y="1" width="998" height="324" rx="21" fill="none" stroke="#35506d" stroke-width="1.5"/>
+</svg>
